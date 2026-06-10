@@ -1,0 +1,16 @@
+{
+  "$schema": "https://anthropic.com/claude-code/marketplace.schema.json",
+  "name": "agent-toolkit-marketplace",
+  "description": "Personal marketplace of reusable, project-agnostic Claude Code agents, commands and patterns.",
+  "owner": {
+    "name": "Michal Stanisz"
+  },
+  "plugins": [
+    {
+      "name": "agent-toolkit",
+      "description": "Project-agnostic subagents (code-explorer / code-architect / code-reviewer), a phased build-feature orchestrator command, plus the agent-design playbook and templates. Agents read the host repo's own CLAUDE.md/AGENTS.md, so they work in any project.",
+      "source": "./plugins/agent-toolkit",
+      "category": "development"
+    }
+  ]
+}
