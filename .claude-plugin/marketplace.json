@@ -8,7 +8,7 @@
   "plugins": [
     {
       "name": "agent-toolkit",
-      "description": "Project-agnostic subagents (code-explorer / code-architect / code-reviewer), a phased build-feature orchestrator command, plus the agent-design playbook and templates. Agents read the host repo's own CLAUDE.md/AGENTS.md, so they work in any project.",
+      "description": "Project-agnostic subagents (code-explorer, domain-expert, code-architect, code-reviewer, doc-keeper, doc-writer), a phased /task-planner orchestrator plus /debug and frontend review commands, and the agent-design playbook + templates. Agents read the host repo's own CLAUDE.md/AGENTS.md, so they work in any project.",
       "source": "./plugins/agent-toolkit",
       "category": "development"
     }
