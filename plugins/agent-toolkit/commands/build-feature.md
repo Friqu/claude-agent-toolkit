@@ -56,7 +56,8 @@ style-consistent changes. Add/update tests alongside the code.
 ## Phase 7: Verify
 Run the repo's tests and linters (find the commands in its docs / package manifest). Then launch 2–3
 `code-reviewer` agents in parallel on the diff; consolidate their findings and fix the real ones. Re-run
-tests after fixing.
+tests after fixing. For **frontend** changes, also run `/design-review`, `/ux-review` and `/visual-audit`
+on the diff.
 
 ## Phase 8: Summary
 Summarize what changed (files + rationale), what you verified (tests/lint output), and anything left open

@@ -12,6 +12,8 @@ any project.
 | Subagent | `code-architect` | Goal → file-level implementation plan (advisory, never edits). |
 | Subagent | `code-reviewer` | Reviews a pending diff against the repo's own conventions. |
 | Command | `/build-feature` | Phased end-to-end implementation that orchestrates the three subagents. |
+| Command | `/debug` | Symptom-driven debug workflow: understand → reproduce → diagnose → fix → verify. |
+| Command | `/design-review` | Static review of changed frontend code for design-system compliance. |
 | Command | `/ux-review` | Static review of changed frontend code for interaction completeness & accessibility. |
 | Command | `/visual-audit` | Static visual + brand audit of changed frontend markup (no app launch). |
 
